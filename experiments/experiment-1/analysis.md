@@ -4,7 +4,6 @@
 **Experiment:** Multilingual Claim Retrieval  
 **Model:** LaBSE (`sentence-transformers/LaBSE`)  
 **Dataset:** 70 claim entries across 7 languages  
-**Status:** Initial retrieval experiment completed; further analysis and validation ongoing.
 
 ## Notebook and Dataset
 
