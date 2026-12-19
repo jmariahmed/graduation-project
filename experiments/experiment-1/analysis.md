@@ -96,6 +96,10 @@ The evaluation was intended to measure the model's ability to retrieve equivalen
 
 ### 5.1 Overall Retrieval Performance
 
+![Experiment 1 Recall Performance](recall_performance.png)
+
+*Figure 1. Recall@1, Recall@3 and Recall@5 for multilingual claim retrieval using LaBSE.*
+
 The experiment produced the following results:
 
 | Evaluation Metric | Result |
