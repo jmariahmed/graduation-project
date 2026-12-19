@@ -1,16 +1,12 @@
 # ClaimTrail — Experiment 2: Evidence-Grounded LLM Evaluation
 
-**Project:** ClaimTrail  
 **Experiment:** Evidence-Grounded LLM Evaluation  
 **Model:** Google FLAN-T5-base  
 **Dataset:** 3 pilot claims  
 **Evaluation conditions:** Claim-only and claim-with-evidence  
 **Execution environment:** Google Colab, CPU runtime
-
-## Notebook and Dataset
-
 - **Google Colab notebook:** https://colab.research.google.com/drive/1vm8BBMgwW_sv-48NBNOj9MOwu3xPe7CC?usp=sharing
-- **GitHub notebook:**
+- **GitHub notebook:** https://github.com/jmariahmed/graduation-project/blob/9da98a06b5adcbe24833b26466bec56762d812bd/experiments/experiment-2/Experiment_2_Evidence_Grounded_LLM.ipynb
 
 ## 1. Introduction
 
