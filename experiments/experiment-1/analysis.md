@@ -1,12 +1,8 @@
 # Experiment 1: Multilingual Claim Retrieval Using LaBSE
 
-**Project:** ClaimTrail  
 **Experiment:** Multilingual Claim Retrieval  
 **Model:** LaBSE (`sentence-transformers/LaBSE`)  
 **Dataset:** 70 claim entries across 7 languages  
-
-## Notebook and Dataset
-
 - **Google Colab notebook:** https://colab.research.google.com/drive/1mjDQMIcNjgdfq7y5zAOwW31ZIT3cpWl_?usp=sharing
 - **GitHub notebook:** https://github.com/jmariahmed/graduation-project/blob/05c30269b0992bfae2723231bfadd334423843d1/experiments/experiment-1/Experiment_1_Multilingual_Retrieval.ipynb
 - **Dataset:** [multilingual_dataset.csv](./multilingual_dataset.csv)
