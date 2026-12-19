@@ -1,0 +1,351 @@
+query_id,query_language,query_claim,rank,result_id,result_language,result_claim,similarity,relevance_score
+C01,English,The Earth revolves around the Sun.,1,C01,Spanish,La Tierra gira alrededor del Sol.,0.9271,2
+C01,English,The Earth revolves around the Sun.,2,C01,French,La Terre tourne autour du Soleil.,0.9178,2
+C01,English,The Earth revolves around the Sun.,3,C01,Chinese,地球围绕太阳旋转.,0.9044,2
+C01,English,The Earth revolves around the Sun.,4,C01,Hindi,पृथ्वी सूर्य के चारों ओर घूमती है।,0.8852,2
+C01,English,The Earth revolves around the Sun.,5,C01,Bengali,পৃথিবী সূর্যের চারপাশে ঘুরছে।,0.8664,2
+C01,Bengali,পৃথিবী সূর্যের চারপাশে ঘুরছে।,1,C01,Hindi,पृथ्वी सूर्य के चारों ओर घूमती है।,0.9705,2
+C01,Bengali,পৃথিবী সূর্যের চারপাশে ঘুরছে।,2,C01,French,La Terre tourne autour du Soleil.,0.9586,2
+C01,Bengali,পৃথিবী সূর্যের চারপাশে ঘুরছে।,3,C01,Spanish,La Tierra gira alrededor del Sol.,0.9487,2
+C01,Bengali,পৃথিবী সূর্যের চারপাশে ঘুরছে।,4,C01,Chinese,地球围绕太阳旋转.,0.9065,2
+C01,Bengali,পৃথিবী সূর্যের চারপাশে ঘুরছে।,5,C01,English,The Earth revolves around the Sun.,0.8664,2
+C01,Spanish,La Tierra gira alrededor del Sol.,1,C01,French,La Terre tourne autour du Soleil.,0.9853,2
+C01,Spanish,La Tierra gira alrededor del Sol.,2,C01,Hindi,पृथ्वी सूर्य के चारों ओर घूमती है।,0.959,2
+C01,Spanish,La Tierra gira alrededor del Sol.,3,C01,Bengali,পৃথিবী সূর্যের চারপাশে ঘুরছে।,0.9487,2
+C01,Spanish,La Tierra gira alrededor del Sol.,4,C01,English,The Earth revolves around the Sun.,0.9271,2
+C01,Spanish,La Tierra gira alrededor del Sol.,5,C01,Chinese,地球围绕太阳旋转.,0.9263,2
+C01,French,La Terre tourne autour du Soleil.,1,C01,Spanish,La Tierra gira alrededor del Sol.,0.9853,2
+C01,French,La Terre tourne autour du Soleil.,2,C01,Bengali,পৃথিবী সূর্যের চারপাশে ঘুরছে।,0.9586,2
+C01,French,La Terre tourne autour du Soleil.,3,C01,Hindi,पृथ्वी सूर्य के चारों ओर घूमती है।,0.9574,2
+C01,French,La Terre tourne autour du Soleil.,4,C01,Chinese,地球围绕太阳旋转.,0.9232,2
+C01,French,La Terre tourne autour du Soleil.,5,C01,English,The Earth revolves around the Sun.,0.9178,2
+C01,Arabic,الأرض تدور حول الشمس,1,C01,French,La Terre tourne autour du Soleil.,0.8787,2
+C01,Arabic,الأرض تدور حول الشمس,2,C01,Chinese,地球围绕太阳旋转.,0.8619,2
+C01,Arabic,الأرض تدور حول الشمس,3,C01,Spanish,La Tierra gira alrededor del Sol.,0.8541,2
+C01,Arabic,الأرض تدور حول الشمس,4,C01,Hindi,पृथ्वी सूर्य के चारों ओर घूमती है।,0.8414,2
+C01,Arabic,الأرض تدور حول الشمس,5,C01,Bengali,পৃথিবী সূর্যের চারপাশে ঘুরছে।,0.838,2
+C01,Chinese,地球围绕太阳旋转.,1,C01,Spanish,La Tierra gira alrededor del Sol.,0.9263,2
+C01,Chinese,地球围绕太阳旋转.,2,C01,French,La Terre tourne autour du Soleil.,0.9232,2
+C01,Chinese,地球围绕太阳旋转.,3,C01,Bengali,পৃথিবী সূর্যের চারপাশে ঘুরছে।,0.9065,2
+C01,Chinese,地球围绕太阳旋转.,4,C01,English,The Earth revolves around the Sun.,0.9044,2
+C01,Chinese,地球围绕太阳旋转.,5,C01,Hindi,पृथ्वी सूर्य के चारों ओर घूमती है।,0.9039,2
+C01,Hindi,पृथ्वी सूर्य के चारों ओर घूमती है।,1,C01,Bengali,পৃথিবী সূর্যের চারপাশে ঘুরছে।,0.9705,2
+C01,Hindi,पृथ्वी सूर्य के चारों ओर घूमती है।,2,C01,Spanish,La Tierra gira alrededor del Sol.,0.959,2
+C01,Hindi,पृथ्वी सूर्य के चारों ओर घूमती है।,3,C01,French,La Terre tourne autour du Soleil.,0.9574,2
+C01,Hindi,पृथ्वी सूर्य के चारों ओर घूमती है।,4,C01,Chinese,地球围绕太阳旋转.,0.9039,2
+C01,Hindi,पृथ्वी सूर्य के चारों ओर घूमती है।,5,C01,English,The Earth revolves around the Sun.,0.8852,2
+C02,English,Water boils at 100 degrees Celsius at sea level.,1,C02,French,L'eau bouille à 100 degrés Celsius au niveau de la mer.,0.9645,2
+C02,English,Water boils at 100 degrees Celsius at sea level.,2,C02,Spanish,El agua hirve a 100 grados centígrados en el nivel del mar.,0.9604,2
+C02,English,Water boils at 100 degrees Celsius at sea level.,3,C02,Hindi,समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता है।,0.9327,2
+C02,English,Water boils at 100 degrees Celsius at sea level.,4,C02,Chinese,"在海平面上,水沸在100摄氏度.",0.911,2
+C02,English,Water boils at 100 degrees Celsius at sea level.,5,C02,Arabic,الماء يغلي عند 100 درجة مئوية على مستوى سطح البحر,0.9032,2
+C02,Bengali,সমুদ্রপৃষ্ঠে পানি ১০০ ডিগ্রি সেলসিয়াস গরম হয়ে যায়।,1,C02,Hindi,समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता है।,0.9065,2
+C02,Bengali,সমুদ্রপৃষ্ঠে পানি ১০০ ডিগ্রি সেলসিয়াস গরম হয়ে যায়।,2,C02,French,L'eau bouille à 100 degrés Celsius au niveau de la mer.,0.9047,2
+C02,Bengali,সমুদ্রপৃষ্ঠে পানি ১০০ ডিগ্রি সেলসিয়াস গরম হয়ে যায়।,3,C02,Spanish,El agua hirve a 100 grados centígrados en el nivel del mar.,0.8917,2
+C02,Bengali,সমুদ্রপৃষ্ঠে পানি ১০০ ডিগ্রি সেলসিয়াস গরম হয়ে যায়।,4,C02,English,Water boils at 100 degrees Celsius at sea level.,0.8894,2
+C02,Bengali,সমুদ্রপৃষ্ঠে পানি ১০০ ডিগ্রি সেলসিয়াস গরম হয়ে যায়।,5,C02,Chinese,"在海平面上,水沸在100摄氏度.",0.8636,2
+C02,Spanish,El agua hirve a 100 grados centígrados en el nivel del mar.,1,C02,French,L'eau bouille à 100 degrés Celsius au niveau de la mer.,0.9749,2
+C02,Spanish,El agua hirve a 100 grados centígrados en el nivel del mar.,2,C02,English,Water boils at 100 degrees Celsius at sea level.,0.9604,2
+C02,Spanish,El agua hirve a 100 grados centígrados en el nivel del mar.,3,C02,Hindi,समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता है।,0.919,2
+C02,Spanish,El agua hirve a 100 grados centígrados en el nivel del mar.,4,C02,Arabic,الماء يغلي عند 100 درجة مئوية على مستوى سطح البحر,0.8927,2
+C02,Spanish,El agua hirve a 100 grados centígrados en el nivel del mar.,5,C02,Bengali,সমুদ্রপৃষ্ঠে পানি ১০০ ডিগ্রি সেলসিয়াস গরম হয়ে যায়।,0.8917,2
+C02,French,L'eau bouille à 100 degrés Celsius au niveau de la mer.,1,C02,Spanish,El agua hirve a 100 grados centígrados en el nivel del mar.,0.9749,2
+C02,French,L'eau bouille à 100 degrés Celsius au niveau de la mer.,2,C02,English,Water boils at 100 degrees Celsius at sea level.,0.9645,2
+C02,French,L'eau bouille à 100 degrés Celsius au niveau de la mer.,3,C02,Hindi,समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता है।,0.9475,2
+C02,French,L'eau bouille à 100 degrés Celsius au niveau de la mer.,4,C02,Arabic,الماء يغلي عند 100 درجة مئوية على مستوى سطح البحر,0.9146,2
+C02,French,L'eau bouille à 100 degrés Celsius au niveau de la mer.,5,C02,Bengali,সমুদ্রপৃষ্ঠে পানি ১০০ ডিগ্রি সেলসিয়াস গরম হয়ে যায়।,0.9047,2
+C02,Arabic,الماء يغلي عند 100 درجة مئوية على مستوى سطح البحر,1,C02,French,L'eau bouille à 100 degrés Celsius au niveau de la mer.,0.9146,2
+C02,Arabic,الماء يغلي عند 100 درجة مئوية على مستوى سطح البحر,2,C02,English,Water boils at 100 degrees Celsius at sea level.,0.9032,2
+C02,Arabic,الماء يغلي عند 100 درجة مئوية على مستوى سطح البحر,3,C02,Spanish,El agua hirve a 100 grados centígrados en el nivel del mar.,0.8927,2
+C02,Arabic,الماء يغلي عند 100 درجة مئوية على مستوى سطح البحر,4,C02,Chinese,"在海平面上,水沸在100摄氏度.",0.8804,2
+C02,Arabic,الماء يغلي عند 100 درجة مئوية على مستوى سطح البحر,5,C02,Hindi,समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता है।,0.8757,2
+C02,Chinese,"在海平面上,水沸在100摄氏度.",1,C02,English,Water boils at 100 degrees Celsius at sea level.,0.911,2
+C02,Chinese,"在海平面上,水沸在100摄氏度.",2,C02,French,L'eau bouille à 100 degrés Celsius au niveau de la mer.,0.8957,2
+C02,Chinese,"在海平面上,水沸在100摄氏度.",3,C02,Spanish,El agua hirve a 100 grados centígrados en el nivel del mar.,0.8886,2
+C02,Chinese,"在海平面上,水沸在100摄氏度.",4,C02,Hindi,समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता है।,0.8805,2
+C02,Chinese,"在海平面上,水沸在100摄氏度.",5,C02,Arabic,الماء يغلي عند 100 درجة مئوية على مستوى سطح البحر,0.8804,2
+C02,Hindi,समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता है।,1,C02,French,L'eau bouille à 100 degrés Celsius au niveau de la mer.,0.9475,2
+C02,Hindi,समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता है।,2,C02,English,Water boils at 100 degrees Celsius at sea level.,0.9327,2
+C02,Hindi,समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता है।,3,C02,Spanish,El agua hirve a 100 grados centígrados en el nivel del mar.,0.919,2
+C02,Hindi,समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता है।,4,C02,Bengali,সমুদ্রপৃষ্ঠে পানি ১০০ ডিগ্রি সেলসিয়াস গরম হয়ে যায়।,0.9065,2
+C02,Hindi,समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता है।,5,C02,Chinese,"在海平面上,水沸在100摄氏度.",0.8805,2
+C03,English,The Great Wall of China is visible from the Moon.,1,C03,French,La Grande Muraille de Chine est visible depuis la Lune.,0.9078,2
+C03,English,The Great Wall of China is visible from the Moon.,2,C03,Spanish,La Gran Muralla de China es visible desde la Luna.,0.8992,2
+C03,English,The Great Wall of China is visible from the Moon.,3,C03,Chinese,从月球可以看到中国大城墙.,0.8184,2
+C03,English,The Great Wall of China is visible from the Moon.,4,C03,Bengali,চাঁদ থেকে চীনের দুর্গ দৃশ্যমান।,0.7867,2
+C03,English,The Great Wall of China is visible from the Moon.,5,C03,Hindi,चीन की महान दीवार चंद्रमा से दिखाई दे रही है।,0.773,2
+C03,Bengali,চাঁদ থেকে চীনের দুর্গ দৃশ্যমান।,1,C03,French,La Grande Muraille de Chine est visible depuis la Lune.,0.8595,2
+C03,Bengali,চাঁদ থেকে চীনের দুর্গ দৃশ্যমান।,2,C03,Spanish,La Gran Muralla de China es visible desde la Luna.,0.8276,2
+C03,Bengali,চাঁদ থেকে চীনের দুর্গ দৃশ্যমান।,3,C03,Hindi,चीन की महान दीवार चंद्रमा से दिखाई दे रही है।,0.8129,2
+C03,Bengali,চাঁদ থেকে চীনের দুর্গ দৃশ্যমান।,4,C03,English,The Great Wall of China is visible from the Moon.,0.7867,2
+C03,Bengali,চাঁদ থেকে চীনের দুর্গ দৃশ্যমান।,5,C03,Chinese,从月球可以看到中国大城墙.,0.7319,2
+C03,Spanish,La Gran Muralla de China es visible desde la Luna.,1,C03,French,La Grande Muraille de Chine est visible depuis la Lune.,0.9733,2
+C03,Spanish,La Gran Muralla de China es visible desde la Luna.,2,C03,Hindi,चीन की महान दीवार चंद्रमा से दिखाई दे रही है।,0.8998,2
+C03,Spanish,La Gran Muralla de China es visible desde la Luna.,3,C03,English,The Great Wall of China is visible from the Moon.,0.8992,2
+C03,Spanish,La Gran Muralla de China es visible desde la Luna.,4,C03,Bengali,চাঁদ থেকে চীনের দুর্গ দৃশ্যমান।,0.8276,2
+C03,Spanish,La Gran Muralla de China es visible desde la Luna.,5,C03,Chinese,从月球可以看到中国大城墙.,0.8221,2
+C03,French,La Grande Muraille de Chine est visible depuis la Lune.,1,C03,Spanish,La Gran Muralla de China es visible desde la Luna.,0.9733,2
+C03,French,La Grande Muraille de Chine est visible depuis la Lune.,2,C03,English,The Great Wall of China is visible from the Moon.,0.9078,2
+C03,French,La Grande Muraille de Chine est visible depuis la Lune.,3,C03,Hindi,चीन की महान दीवार चंद्रमा से दिखाई दे रही है।,0.8894,2
+C03,French,La Grande Muraille de Chine est visible depuis la Lune.,4,C03,Bengali,চাঁদ থেকে চীনের দুর্গ দৃশ্যমান।,0.8595,2
+C03,French,La Grande Muraille de Chine est visible depuis la Lune.,5,C03,Chinese,从月球可以看到中国大城墙.,0.808,2
+C03,Arabic,جدار الصين العظيم مرئي من القمر,1,C03,Chinese,从月球可以看到中国大城墙.,0.8389,2
+C03,Arabic,جدار الصين العظيم مرئي من القمر,2,C03,Spanish,La Gran Muralla de China es visible desde la Luna.,0.7836,2
+C03,Arabic,جدار الصين العظيم مرئي من القمر,3,C03,French,La Grande Muraille de Chine est visible depuis la Lune.,0.7601,2
+C03,Arabic,جدار الصين العظيم مرئي من القمر,4,C03,English,The Great Wall of China is visible from the Moon.,0.7418,2
+C03,Arabic,جدار الصين العظيم مرئي من القمر,5,C03,Hindi,चीन की महान दीवार चंद्रमा से दिखाई दे रही है।,0.711,2
+C03,Chinese,从月球可以看到中国大城墙.,1,C03,Arabic,جدار الصين العظيم مرئي من القمر,0.8389,2
+C03,Chinese,从月球可以看到中国大城墙.,2,C03,Spanish,La Gran Muralla de China es visible desde la Luna.,0.8221,2
+C03,Chinese,从月球可以看到中国大城墙.,3,C03,English,The Great Wall of China is visible from the Moon.,0.8184,2
+C03,Chinese,从月球可以看到中国大城墙.,4,C03,French,La Grande Muraille de Chine est visible depuis la Lune.,0.808,2
+C03,Chinese,从月球可以看到中国大城墙.,5,C03,Bengali,চাঁদ থেকে চীনের দুর্গ দৃশ্যমান।,0.7319,2
+C03,Hindi,चीन की महान दीवार चंद्रमा से दिखाई दे रही है।,1,C03,Spanish,La Gran Muralla de China es visible desde la Luna.,0.8998,2
+C03,Hindi,चीन की महान दीवार चंद्रमा से दिखाई दे रही है।,2,C03,French,La Grande Muraille de Chine est visible depuis la Lune.,0.8894,2
+C03,Hindi,चीन की महान दीवार चंद्रमा से दिखाई दे रही है।,3,C03,Bengali,চাঁদ থেকে চীনের দুর্গ দৃশ্যমান।,0.8129,2
+C03,Hindi,चीन की महान दीवार चंद्रमा से दिखाई दे रही है।,4,C03,English,The Great Wall of China is visible from the Moon.,0.773,2
+C03,Hindi,चीन की महान दीवार चंद्रमा से दिखाई दे रही है।,5,C03,Arabic,جدار الصين العظيم مرئي من القمر,0.711,2
+C04,English,Humans use only 10 percent of their brains.,1,C04,Spanish,Los humanos solo usan el 10 por ciento de su cerebro.,0.9506,2
+C04,English,Humans use only 10 percent of their brains.,2,C04,French,Les humains n'utilisent que 10% de leur cerveau.,0.9453,2
+C04,English,Humans use only 10 percent of their brains.,3,C04,Chinese,人类只使用10%的大脑.,0.9306,2
+C04,English,Humans use only 10 percent of their brains.,4,C04,Hindi,मनुष्य अपने मस्तिष्क का केवल 10 प्रतिशत ही उपयोग करते हैं।,0.9259,2
+C04,English,Humans use only 10 percent of their brains.,5,C04,Bengali,মানুষ তার মস্তিষ্কের মাত্র ১০ শতাংশ ব্যবহার করে।,0.9049,2
+C04,Bengali,মানুষ তার মস্তিষ্কের মাত্র ১০ শতাংশ ব্যবহার করে।,1,C04,Hindi,मनुष्य अपने मस्तिष्क का केवल 10 प्रतिशत ही उपयोग करते हैं।,0.9578,2
+C04,Bengali,মানুষ তার মস্তিষ্কের মাত্র ১০ শতাংশ ব্যবহার করে।,2,C04,French,Les humains n'utilisent que 10% de leur cerveau.,0.949,2
+C04,Bengali,মানুষ তার মস্তিষ্কের মাত্র ১০ শতাংশ ব্যবহার করে।,3,C04,Spanish,Los humanos solo usan el 10 por ciento de su cerebro.,0.9446,2
+C04,Bengali,মানুষ তার মস্তিষ্কের মাত্র ১০ শতাংশ ব্যবহার করে।,4,C04,English,Humans use only 10 percent of their brains.,0.9049,2
+C04,Bengali,মানুষ তার মস্তিষ্কের মাত্র ১০ শতাংশ ব্যবহার করে।,5,C04,Chinese,人类只使用10%的大脑.,0.8757,2
+C04,Spanish,Los humanos solo usan el 10 por ciento de su cerebro.,1,C04,French,Les humains n'utilisent que 10% de leur cerveau.,0.9871,2
+C04,Spanish,Los humanos solo usan el 10 por ciento de su cerebro.,2,C04,Hindi,मनुष्य अपने मस्तिष्क का केवल 10 प्रतिशत ही उपयोग करते हैं।,0.9746,2
+C04,Spanish,Los humanos solo usan el 10 por ciento de su cerebro.,3,C04,English,Humans use only 10 percent of their brains.,0.9506,2
+C04,Spanish,Los humanos solo usan el 10 por ciento de su cerebro.,4,C04,Bengali,মানুষ তার মস্তিষ্কের মাত্র ১০ শতাংশ ব্যবহার করে।,0.9446,2
+C04,Spanish,Los humanos solo usan el 10 por ciento de su cerebro.,5,C04,Chinese,人类只使用10%的大脑.,0.9207,2
+C04,French,Les humains n'utilisent que 10% de leur cerveau.,1,C04,Spanish,Los humanos solo usan el 10 por ciento de su cerebro.,0.9871,2
+C04,French,Les humains n'utilisent que 10% de leur cerveau.,2,C04,Hindi,मनुष्य अपने मस्तिष्क का केवल 10 प्रतिशत ही उपयोग करते हैं।,0.9783,2
+C04,French,Les humains n'utilisent que 10% de leur cerveau.,3,C04,Bengali,মানুষ তার মস্তিষ্কের মাত্র ১০ শতাংশ ব্যবহার করে।,0.949,2
+C04,French,Les humains n'utilisent que 10% de leur cerveau.,4,C04,English,Humans use only 10 percent of their brains.,0.9453,2
+C04,French,Les humains n'utilisent que 10% de leur cerveau.,5,C04,Chinese,人类只使用10%的大脑.,0.9309,2
+C04,Arabic,البشر لا يستخدمون سوى 10 في المائة من أدمغتنا,1,C04,English,Humans use only 10 percent of their brains.,0.8693,2
+C04,Arabic,البشر لا يستخدمون سوى 10 في المائة من أدمغتنا,2,C04,French,Les humains n'utilisent que 10% de leur cerveau.,0.8493,2
+C04,Arabic,البشر لا يستخدمون سوى 10 في المائة من أدمغتنا,3,C04,Spanish,Los humanos solo usan el 10 por ciento de su cerebro.,0.8432,2
+C04,Arabic,البشر لا يستخدمون سوى 10 في المائة من أدمغتنا,4,C04,Chinese,人类只使用10%的大脑.,0.8224,2
+C04,Arabic,البشر لا يستخدمون سوى 10 في المائة من أدمغتنا,5,C04,Hindi,मनुष्य अपने मस्तिष्क का केवल 10 प्रतिशत ही उपयोग करते हैं।,0.8196,2
+C04,Chinese,人类只使用10%的大脑.,1,C04,French,Les humains n'utilisent que 10% de leur cerveau.,0.9309,2
+C04,Chinese,人类只使用10%的大脑.,2,C04,English,Humans use only 10 percent of their brains.,0.9306,2
+C04,Chinese,人类只使用10%的大脑.,3,C04,Spanish,Los humanos solo usan el 10 por ciento de su cerebro.,0.9207,2
+C04,Chinese,人类只使用10%的大脑.,4,C04,Hindi,मनुष्य अपने मस्तिष्क का केवल 10 प्रतिशत ही उपयोग करते हैं।,0.8889,2
+C04,Chinese,人类只使用10%的大脑.,5,C04,Bengali,মানুষ তার মস্তিষ্কের মাত্র ১০ শতাংশ ব্যবহার করে।,0.8757,2
+C04,Hindi,मनुष्य अपने मस्तिष्क का केवल 10 प्रतिशत ही उपयोग करते हैं।,1,C04,French,Les humains n'utilisent que 10% de leur cerveau.,0.9783,2
+C04,Hindi,मनुष्य अपने मस्तिष्क का केवल 10 प्रतिशत ही उपयोग करते हैं।,2,C04,Spanish,Los humanos solo usan el 10 por ciento de su cerebro.,0.9746,2
+C04,Hindi,मनुष्य अपने मस्तिष्क का केवल 10 प्रतिशत ही उपयोग करते हैं।,3,C04,Bengali,মানুষ তার মস্তিষ্কের মাত্র ১০ শতাংশ ব্যবহার করে।,0.9578,2
+C04,Hindi,मनुष्य अपने मस्तिष्क का केवल 10 प्रतिशत ही उपयोग करते हैं।,4,C04,English,Humans use only 10 percent of their brains.,0.9259,2
+C04,Hindi,मनुष्य अपने मस्तिष्क का केवल 10 प्रतिशत ही उपयोग करते हैं।,5,C04,Chinese,人类只使用10%的大脑.,0.8889,2
+C05,English,Lightning never strikes the same place twice.,1,C05,Spanish,El rayo nunca golpea el mismo lugar dos veces.,0.9069,2
+C05,English,Lightning never strikes the same place twice.,2,C05,French,La foudre ne frappe jamais deux fois le même endroit.,0.8888,2
+C05,English,Lightning never strikes the same place twice.,3,C05,Chinese,闪电从来没有两次撞击同一地点.,0.8883,2
+C05,English,Lightning never strikes the same place twice.,4,C05,Bengali,বজ্রপাত কখনো একই জায়গায় দুবার আঘাত করে না।,0.8878,2
+C05,English,Lightning never strikes the same place twice.,5,C05,Arabic,الرعد لا يضرب نفس المكان مرتين,0.8471,2
+C05,Bengali,বজ্রপাত কখনো একই জায়গায় দুবার আঘাত করে না।,1,C05,French,La foudre ne frappe jamais deux fois le même endroit.,0.9468,2
+C05,Bengali,বজ্রপাত কখনো একই জায়গায় দুবার আঘাত করে না।,2,C05,Spanish,El rayo nunca golpea el mismo lugar dos veces.,0.9278,2
+C05,Bengali,বজ্রপাত কখনো একই জায়গায় দুবার আঘাত করে না।,3,C05,English,Lightning never strikes the same place twice.,0.8878,2
+C05,Bengali,বজ্রপাত কখনো একই জায়গায় দুবার আঘাত করে না।,4,C05,Chinese,闪电从来没有两次撞击同一地点.,0.8421,2
+C05,Bengali,বজ্রপাত কখনো একই জায়গায় দুবার আঘাত করে না।,5,C05,Arabic,الرعد لا يضرب نفس المكان مرتين,0.824,2
+C05,Spanish,El rayo nunca golpea el mismo lugar dos veces.,1,C05,French,La foudre ne frappe jamais deux fois le même endroit.,0.9368,2
+C05,Spanish,El rayo nunca golpea el mismo lugar dos veces.,2,C05,Bengali,বজ্রপাত কখনো একই জায়গায় দুবার আঘাত করে না।,0.9278,2
+C05,Spanish,El rayo nunca golpea el mismo lugar dos veces.,3,C05,English,Lightning never strikes the same place twice.,0.9069,2
+C05,Spanish,El rayo nunca golpea el mismo lugar dos veces.,4,C05,Chinese,闪电从来没有两次撞击同一地点.,0.8624,2
+C05,Spanish,El rayo nunca golpea el mismo lugar dos veces.,5,C05,Arabic,الرعد لا يضرب نفس المكان مرتين,0.8397,2
+C05,French,La foudre ne frappe jamais deux fois le même endroit.,1,C05,Bengali,বজ্রপাত কখনো একই জায়গায় দুবার আঘাত করে না।,0.9468,2
+C05,French,La foudre ne frappe jamais deux fois le même endroit.,2,C05,Spanish,El rayo nunca golpea el mismo lugar dos veces.,0.9368,2
+C05,French,La foudre ne frappe jamais deux fois le même endroit.,3,C05,English,Lightning never strikes the same place twice.,0.8888,2
+C05,French,La foudre ne frappe jamais deux fois le même endroit.,4,C05,Arabic,الرعد لا يضرب نفس المكان مرتين,0.8587,2
+C05,French,La foudre ne frappe jamais deux fois le même endroit.,5,C05,Chinese,闪电从来没有两次撞击同一地点.,0.844,2
+C05,Arabic,الرعد لا يضرب نفس المكان مرتين,1,C05,French,La foudre ne frappe jamais deux fois le même endroit.,0.8587,2
+C05,Arabic,الرعد لا يضرب نفس المكان مرتين,2,C05,English,Lightning never strikes the same place twice.,0.8471,2
+C05,Arabic,الرعد لا يضرب نفس المكان مرتين,3,C05,Spanish,El rayo nunca golpea el mismo lugar dos veces.,0.8397,2
+C05,Arabic,الرعد لا يضرب نفس المكان مرتين,4,C05,Bengali,বজ্রপাত কখনো একই জায়গায় দুবার আঘাত করে না।,0.824,2
+C05,Arabic,الرعد لا يضرب نفس المكان مرتين,5,C05,Chinese,闪电从来没有两次撞击同一地点.,0.778,2
+C05,Chinese,闪电从来没有两次撞击同一地点.,1,C05,English,Lightning never strikes the same place twice.,0.8883,2
+C05,Chinese,闪电从来没有两次撞击同一地点.,2,C05,Spanish,El rayo nunca golpea el mismo lugar dos veces.,0.8624,2
+C05,Chinese,闪电从来没有两次撞击同一地点.,3,C05,French,La foudre ne frappe jamais deux fois le même endroit.,0.844,2
+C05,Chinese,闪电从来没有两次撞击同一地点.,4,C05,Bengali,বজ্রপাত কখনো একই জায়গায় দুবার আঘাত করে না।,0.8421,2
+C05,Chinese,闪电从来没有两次撞击同一地点.,5,C05,Arabic,الرعد لا يضرب نفس المكان مرتين,0.778,2
+C05,Hindi,बिजली कभी भी एक ही स्थान पर दो बार नहीं आती है।,1,C05,Bengali,বজ্রপাত কখনো একই জায়গায় দুবার আঘাত করে না।,0.8226,2
+C05,Hindi,बिजली कभी भी एक ही स्थान पर दो बार नहीं आती है।,2,C05,French,La foudre ne frappe jamais deux fois le même endroit.,0.8197,2
+C05,Hindi,बिजली कभी भी एक ही स्थान पर दो बार नहीं आती है।,3,C05,Spanish,El rayo nunca golpea el mismo lugar dos veces.,0.8112,2
+C05,Hindi,बिजली कभी भी एक ही स्थान पर दो बार नहीं आती है।,4,C05,English,Lightning never strikes the same place twice.,0.7661,2
+C05,Hindi,बिजली कभी भी एक ही स्थान पर दो बार नहीं आती है।,5,C05,Chinese,闪电从来没有两次撞击同一地点.,0.7344,2
+C06,English,Bats are blind.,1,C06,French,Les chauves-souris sont aveugles.,0.8522,2
+C06,English,Bats are blind.,2,C06,Bengali,ব্যাটস অন্ধ।,0.8323,2
+C06,English,Bats are blind.,3,C06,Hindi,चमगादड़ अंधे हैं।,0.8286,2
+C06,English,Bats are blind.,4,C06,Chinese,蝙蝠是盲人.,0.797,2
+C06,English,Bats are blind.,5,C06,Spanish,Los murciélagos son ciegos.,0.7304,2
+C06,Bengali,ব্যাটস অন্ধ।,1,C06,English,Bats are blind.,0.8323,2
+C06,Bengali,ব্যাটস অন্ধ।,2,C06,Hindi,चमगादड़ अंधे हैं।,0.7791,2
+C06,Bengali,ব্যাটস অন্ধ।,3,C06,French,Les chauves-souris sont aveugles.,0.6887,2
+C06,Bengali,ব্যাটস অন্ধ।,4,C06,Chinese,蝙蝠是盲人.,0.679,2
+C06,Bengali,ব্যাটস অন্ধ।,5,C06,Spanish,Los murciélagos son ciegos.,0.5999,2
+C06,Spanish,Los murciélagos son ciegos.,1,C06,French,Les chauves-souris sont aveugles.,0.7751,2
+C06,Spanish,Los murciélagos son ciegos.,2,C06,Hindi,चमगादड़ अंधे हैं।,0.7398,2
+C06,Spanish,Los murciélagos son ciegos.,3,C06,English,Bats are blind.,0.7304,2
+C06,Spanish,Los murciélagos son ciegos.,4,C06,Chinese,蝙蝠是盲人.,0.6398,2
+C06,Spanish,Los murciélagos son ciegos.,5,C06,Bengali,ব্যাটস অন্ধ।,0.5999,2
+C06,French,Les chauves-souris sont aveugles.,1,C06,English,Bats are blind.,0.8522,2
+C06,French,Les chauves-souris sont aveugles.,2,C06,Hindi,चमगादड़ अंधे हैं।,0.7808,2
+C06,French,Les chauves-souris sont aveugles.,3,C06,Spanish,Los murciélagos son ciegos.,0.7751,2
+C06,French,Les chauves-souris sont aveugles.,4,C06,Chinese,蝙蝠是盲人.,0.7423,2
+C06,French,Les chauves-souris sont aveugles.,5,C06,Bengali,ব্যাটস অন্ধ।,0.6887,2
+C06,Arabic,الخفافيش عمياء,1,C06,French,Les chauves-souris sont aveugles.,0.5603,2
+C06,Arabic,الخفافيش عمياء,2,C06,Spanish,Los murciélagos son ciegos.,0.4691,2
+C06,Arabic,الخفافيش عمياء,3,C06,Chinese,蝙蝠是盲人.,0.4647,2
+C06,Arabic,الخفافيش عمياء,4,C06,English,Bats are blind.,0.4622,2
+C06,Arabic,الخفافيش عمياء,5,C06,Hindi,चमगादड़ अंधे हैं।,0.4527,2
+C06,Chinese,蝙蝠是盲人.,1,C06,English,Bats are blind.,0.797,2
+C06,Chinese,蝙蝠是盲人.,2,C06,French,Les chauves-souris sont aveugles.,0.7423,2
+C06,Chinese,蝙蝠是盲人.,3,C06,Bengali,ব্যাটস অন্ধ।,0.679,2
+C06,Chinese,蝙蝠是盲人.,4,C06,Hindi,चमगादड़ अंधे हैं।,0.6725,2
+C06,Chinese,蝙蝠是盲人.,5,C06,Spanish,Los murciélagos son ciegos.,0.6398,2
+C06,Hindi,चमगादड़ अंधे हैं।,1,C06,English,Bats are blind.,0.8286,2
+C06,Hindi,चमगादड़ अंधे हैं।,2,C06,French,Les chauves-souris sont aveugles.,0.7808,2
+C06,Hindi,चमगादड़ अंधे हैं।,3,C06,Bengali,ব্যাটস অন্ধ।,0.7791,2
+C06,Hindi,चमगादड़ अंधे हैं।,4,C06,Spanish,Los murciélagos son ciegos.,0.7398,2
+C06,Hindi,चमगादड़ अंधे हैं।,5,C06,Chinese,蝙蝠是盲人.,0.6725,2
+C07,English,Gold is heavier than silver.,1,C07,Spanish,El oro es más pesado que la plata.,0.9322,2
+C07,English,Gold is heavier than silver.,2,C07,Chinese,金比银更重.,0.929,2
+C07,English,Gold is heavier than silver.,3,C07,Hindi,सोने चांदी से भारी है।,0.9139,2
+C07,English,Gold is heavier than silver.,4,C07,Bengali,সোনা রূপা থেকে ভারী।,0.9103,2
+C07,English,Gold is heavier than silver.,5,C07,French,L'or est plus lourd que l'argent.,0.9061,2
+C07,Bengali,সোনা রূপা থেকে ভারী।,1,C07,Hindi,सोने चांदी से भारी है।,0.9355,2
+C07,Bengali,সোনা রূপা থেকে ভারী।,2,C07,Chinese,金比银更重.,0.9221,2
+C07,Bengali,সোনা রূপা থেকে ভারী।,3,C07,Spanish,El oro es más pesado que la plata.,0.9104,2
+C07,Bengali,সোনা রূপা থেকে ভারী।,4,C07,English,Gold is heavier than silver.,0.9103,2
+C07,Bengali,সোনা রূপা থেকে ভারী।,5,C07,French,L'or est plus lourd que l'argent.,0.8973,2
+C07,Spanish,El oro es más pesado que la plata.,1,C07,French,L'or est plus lourd que l'argent.,0.9726,2
+C07,Spanish,El oro es más pesado que la plata.,2,C07,English,Gold is heavier than silver.,0.9322,2
+C07,Spanish,El oro es más pesado que la plata.,3,C07,Hindi,सोने चांदी से भारी है।,0.9294,2
+C07,Spanish,El oro es más pesado que la plata.,4,C07,Bengali,সোনা রূপা থেকে ভারী।,0.9104,2
+C07,Spanish,El oro es más pesado que la plata.,5,C07,Chinese,金比银更重.,0.8938,2
+C07,French,L'or est plus lourd que l'argent.,1,C07,Spanish,El oro es más pesado que la plata.,0.9726,2
+C07,French,L'or est plus lourd que l'argent.,2,C07,Hindi,सोने चांदी से भारी है।,0.9288,2
+C07,French,L'or est plus lourd que l'argent.,3,C07,English,Gold is heavier than silver.,0.9061,2
+C07,French,L'or est plus lourd que l'argent.,4,C07,Bengali,সোনা রূপা থেকে ভারী।,0.8973,2
+C07,French,L'or est plus lourd que l'argent.,5,C07,Chinese,金比银更重.,0.8841,2
+C07,Arabic,الذهب ثقيل من الفضة,1,C07,Bengali,সোনা রূপা থেকে ভারী।,0.7342,2
+C07,Arabic,الذهب ثقيل من الفضة,2,C07,Chinese,金比银更重.,0.7107,2
+C07,Arabic,الذهب ثقيل من الفضة,3,C07,Hindi,सोने चांदी से भारी है।,0.6911,2
+C07,Arabic,الذهب ثقيل من الفضة,4,C07,English,Gold is heavier than silver.,0.6789,2
+C07,Arabic,الذهب ثقيل من الفضة,5,C07,Spanish,El oro es más pesado que la plata.,0.6753,2
+C07,Chinese,金比银更重.,1,C07,English,Gold is heavier than silver.,0.929,2
+C07,Chinese,金比银更重.,2,C07,Bengali,সোনা রূপা থেকে ভারী।,0.9221,2
+C07,Chinese,金比银更重.,3,C07,Spanish,El oro es más pesado que la plata.,0.8938,2
+C07,Chinese,金比银更重.,4,C07,Hindi,सोने चांदी से भारी है।,0.8888,2
+C07,Chinese,金比银更重.,5,C07,French,L'or est plus lourd que l'argent.,0.8841,2
+C07,Hindi,सोने चांदी से भारी है।,1,C07,Bengali,সোনা রূপা থেকে ভারী।,0.9355,2
+C07,Hindi,सोने चांदी से भारी है।,2,C07,Spanish,El oro es más pesado que la plata.,0.9294,2
+C07,Hindi,सोने चांदी से भारी है।,3,C07,French,L'or est plus lourd que l'argent.,0.9288,2
+C07,Hindi,सोने चांदी से भारी है।,4,C07,English,Gold is heavier than silver.,0.9139,2
+C07,Hindi,सोने चांदी से भारी है।,5,C07,Chinese,金比银更重.,0.8888,2
+C08,English,The seasons are caused by Earth's distance from the Sun.,1,C08,French,Les saisons sont causées par la distance de la Terre du Soleil.,0.9326,2
+C08,English,The seasons are caused by Earth's distance from the Sun.,2,C08,Chinese,季节是由于地球与太阳的距离造成的.,0.9293,2
+C08,English,The seasons are caused by Earth's distance from the Sun.,3,C08,Spanish,Las estaciones son causadas por la distancia de la Tierra al Sol.,0.9139,2
+C08,English,The seasons are caused by Earth's distance from the Sun.,4,C08,Bengali,পৃথিবীর সূর্য থেকে দূরত্বের কারণে ঋতুগুলো উৎপন্ন হয়।,0.8995,2
+C08,English,The seasons are caused by Earth's distance from the Sun.,5,C08,Hindi,मौसम पृथ्वी के सूर्य से दूरी के कारण होते हैं।,0.8695,2
+C08,Bengali,পৃথিবীর সূর্য থেকে দূরত্বের কারণে ঋতুগুলো উৎপন্ন হয়।,1,C08,French,Les saisons sont causées par la distance de la Terre du Soleil.,0.9332,2
+C08,Bengali,পৃথিবীর সূর্য থেকে দূরত্বের কারণে ঋতুগুলো উৎপন্ন হয়।,2,C08,Hindi,मौसम पृथ्वी के सूर्य से दूरी के कारण होते हैं।,0.9154,2
+C08,Bengali,পৃথিবীর সূর্য থেকে দূরত্বের কারণে ঋতুগুলো উৎপন্ন হয়।,3,C08,Spanish,Las estaciones son causadas por la distancia de la Tierra al Sol.,0.9044,2
+C08,Bengali,পৃথিবীর সূর্য থেকে দূরত্বের কারণে ঋতুগুলো উৎপন্ন হয়।,4,C08,English,The seasons are caused by Earth's distance from the Sun.,0.8995,2
+C08,Bengali,পৃথিবীর সূর্য থেকে দূরত্বের কারণে ঋতুগুলো উৎপন্ন হয়।,5,C08,Chinese,季节是由于地球与太阳的距离造成的.,0.8871,2
+C08,Spanish,Las estaciones son causadas por la distancia de la Tierra al Sol.,1,C08,French,Les saisons sont causées par la distance de la Terre du Soleil.,0.9373,2
+C08,Spanish,Las estaciones son causadas por la distancia de la Tierra al Sol.,2,C08,English,The seasons are caused by Earth's distance from the Sun.,0.9139,2
+C08,Spanish,Las estaciones son causadas por la distancia de la Tierra al Sol.,3,C08,Bengali,পৃথিবীর সূর্য থেকে দূরত্বের কারণে ঋতুগুলো উৎপন্ন হয়।,0.9044,2
+C08,Spanish,Las estaciones son causadas por la distancia de la Tierra al Sol.,4,C08,Chinese,季节是由于地球与太阳的距离造成的.,0.8952,2
+C08,Spanish,Las estaciones son causadas por la distancia de la Tierra al Sol.,5,C08,Hindi,मौसम पृथ्वी के सूर्य से दूरी के कारण होते हैं।,0.8941,2
+C08,French,Les saisons sont causées par la distance de la Terre du Soleil.,1,C08,Spanish,Las estaciones son causadas por la distancia de la Tierra al Sol.,0.9373,2
+C08,French,Les saisons sont causées par la distance de la Terre du Soleil.,2,C08,Bengali,পৃথিবীর সূর্য থেকে দূরত্বের কারণে ঋতুগুলো উৎপন্ন হয়।,0.9332,2
+C08,French,Les saisons sont causées par la distance de la Terre du Soleil.,3,C08,English,The seasons are caused by Earth's distance from the Sun.,0.9326,2
+C08,French,Les saisons sont causées par la distance de la Terre du Soleil.,4,C08,Chinese,季节是由于地球与太阳的距离造成的.,0.9244,2
+C08,French,Les saisons sont causées par la distance de la Terre du Soleil.,5,C08,Hindi,मौसम पृथ्वी के सूर्य से दूरी के कारण होते हैं।,0.9076,2
+C08,Arabic,المواسم تسبب بعيد الأرض عن الشمس,1,C08,Chinese,季节是由于地球与太阳的距离造成的.,0.7734,2
+C08,Arabic,المواسم تسبب بعيد الأرض عن الشمس,2,C08,English,The seasons are caused by Earth's distance from the Sun.,0.7672,2
+C08,Arabic,المواسم تسبب بعيد الأرض عن الشمس,3,C08,French,Les saisons sont causées par la distance de la Terre du Soleil.,0.7275,2
+C08,Arabic,المواسم تسبب بعيد الأرض عن الشمس,4,C08,Bengali,পৃথিবীর সূর্য থেকে দূরত্বের কারণে ঋতুগুলো উৎপন্ন হয়।,0.7228,2
+C08,Arabic,المواسم تسبب بعيد الأرض عن الشمس,5,C08,Spanish,Las estaciones son causadas por la distancia de la Tierra al Sol.,0.6886,2
+C08,Chinese,季节是由于地球与太阳的距离造成的.,1,C08,English,The seasons are caused by Earth's distance from the Sun.,0.9293,2
+C08,Chinese,季节是由于地球与太阳的距离造成的.,2,C08,French,Les saisons sont causées par la distance de la Terre du Soleil.,0.9244,2
+C08,Chinese,季节是由于地球与太阳的距离造成的.,3,C08,Spanish,Las estaciones son causadas por la distancia de la Tierra al Sol.,0.8952,2
+C08,Chinese,季节是由于地球与太阳的距离造成的.,4,C08,Bengali,পৃথিবীর সূর্য থেকে দূরত্বের কারণে ঋতুগুলো উৎপন্ন হয়।,0.8871,2
+C08,Chinese,季节是由于地球与太阳的距离造成的.,5,C08,Hindi,मौसम पृथ्वी के सूर्य से दूरी के कारण होते हैं।,0.8529,2
+C08,Hindi,मौसम पृथ्वी के सूर्य से दूरी के कारण होते हैं।,1,C08,Bengali,পৃথিবীর সূর্য থেকে দূরত্বের কারণে ঋতুগুলো উৎপন্ন হয়।,0.9154,2
+C08,Hindi,मौसम पृथ्वी के सूर्य से दूरी के कारण होते हैं।,2,C08,French,Les saisons sont causées par la distance de la Terre du Soleil.,0.9076,2
+C08,Hindi,मौसम पृथ्वी के सूर्य से दूरी के कारण होते हैं।,3,C08,Spanish,Las estaciones son causadas por la distancia de la Tierra al Sol.,0.8941,2
+C08,Hindi,मौसम पृथ्वी के सूर्य से दूरी के कारण होते हैं।,4,C08,English,The seasons are caused by Earth's distance from the Sun.,0.8695,2
+C08,Hindi,मौसम पृथ्वी के सूर्य से दूरी के कारण होते हैं।,5,C08,Chinese,季节是由于地球与太阳的距离造成的.,0.8529,2
+C09,English,Antibiotics can treat viral infections.,1,C09,French,Les antibiotiques peuvent traiter les infections virales.,0.9257,2
+C09,English,Antibiotics can treat viral infections.,2,C09,Bengali,অ্যান্টিবায়োটিক ভাইরাল সংক্রমণকে চিকিৎসা করতে পারে।,0.9207,2
+C09,English,Antibiotics can treat viral infections.,3,C09,Arabic,المضادات الحيوية يمكن أن تعالج العدوى الفيروسية.,0.9092,2
+C09,English,Antibiotics can treat viral infections.,4,C09,Spanish,Los antibióticos pueden tratar las infecciones virales.,0.9063,2
+C09,English,Antibiotics can treat viral infections.,5,C09,Chinese,抗生素可以治疗病毒感染.,0.8994,2
+C09,Bengali,অ্যান্টিবায়োটিক ভাইরাল সংক্রমণকে চিকিৎসা করতে পারে।,1,C09,Hindi,एंटीबायोटिक वायरस संक्रमण का इलाज कर सकते हैं।,0.9579,2
+C09,Bengali,অ্যান্টিবায়োটিক ভাইরাল সংক্রমণকে চিকিৎসা করতে পারে।,2,C09,French,Les antibiotiques peuvent traiter les infections virales.,0.9417,2
+C09,Bengali,অ্যান্টিবায়োটিক ভাইরাল সংক্রমণকে চিকিৎসা করতে পারে।,3,C09,Spanish,Los antibióticos pueden tratar las infecciones virales.,0.922,2
+C09,Bengali,অ্যান্টিবায়োটিক ভাইরাল সংক্রমণকে চিকিৎসা করতে পারে।,4,C09,English,Antibiotics can treat viral infections.,0.9207,2
+C09,Bengali,অ্যান্টিবায়োটিক ভাইরাল সংক্রমণকে চিকিৎসা করতে পারে।,5,C09,Arabic,المضادات الحيوية يمكن أن تعالج العدوى الفيروسية.,0.9141,2
+C09,Spanish,Los antibióticos pueden tratar las infecciones virales.,1,C09,French,Les antibiotiques peuvent traiter les infections virales.,0.9802,2
+C09,Spanish,Los antibióticos pueden tratar las infecciones virales.,2,C09,Arabic,المضادات الحيوية يمكن أن تعالج العدوى الفيروسية.,0.9453,2
+C09,Spanish,Los antibióticos pueden tratar las infecciones virales.,3,C09,Hindi,एंटीबायोटिक वायरस संक्रमण का इलाज कर सकते हैं।,0.9296,2
+C09,Spanish,Los antibióticos pueden tratar las infecciones virales.,4,C09,Bengali,অ্যান্টিবায়োটিক ভাইরাল সংক্রমণকে চিকিৎসা করতে পারে।,0.922,2
+C09,Spanish,Los antibióticos pueden tratar las infecciones virales.,5,C09,English,Antibiotics can treat viral infections.,0.9063,2
+C09,French,Les antibiotiques peuvent traiter les infections virales.,1,C09,Spanish,Los antibióticos pueden tratar las infecciones virales.,0.9802,2
+C09,French,Les antibiotiques peuvent traiter les infections virales.,2,C09,Arabic,المضادات الحيوية يمكن أن تعالج العدوى الفيروسية.,0.9479,2
+C09,French,Les antibiotiques peuvent traiter les infections virales.,3,C09,Hindi,एंटीबायोटिक वायरस संक्रमण का इलाज कर सकते हैं।,0.9438,2
+C09,French,Les antibiotiques peuvent traiter les infections virales.,4,C09,Bengali,অ্যান্টিবায়োটিক ভাইরাল সংক্রমণকে চিকিৎসা করতে পারে।,0.9417,2
+C09,French,Les antibiotiques peuvent traiter les infections virales.,5,C09,English,Antibiotics can treat viral infections.,0.9257,2
+C09,Arabic,المضادات الحيوية يمكن أن تعالج العدوى الفيروسية.,1,C09,French,Les antibiotiques peuvent traiter les infections virales.,0.9479,2
+C09,Arabic,المضادات الحيوية يمكن أن تعالج العدوى الفيروسية.,2,C09,Spanish,Los antibióticos pueden tratar las infecciones virales.,0.9453,2
+C09,Arabic,المضادات الحيوية يمكن أن تعالج العدوى الفيروسية.,3,C09,Bengali,অ্যান্টিবায়োটিক ভাইরাল সংক্রমণকে চিকিৎসা করতে পারে।,0.9141,2
+C09,Arabic,المضادات الحيوية يمكن أن تعالج العدوى الفيروسية.,4,C09,English,Antibiotics can treat viral infections.,0.9092,2
+C09,Arabic,المضادات الحيوية يمكن أن تعالج العدوى الفيروسية.,5,C09,Hindi,एंटीबायोटिक वायरस संक्रमण का इलाज कर सकते हैं।,0.9081,2
+C09,Chinese,抗生素可以治疗病毒感染.,1,C09,English,Antibiotics can treat viral infections.,0.8994,2
+C09,Chinese,抗生素可以治疗病毒感染.,2,C09,Arabic,المضادات الحيوية يمكن أن تعالج العدوى الفيروسية.,0.8903,2
+C09,Chinese,抗生素可以治疗病毒感染.,3,C09,Bengali,অ্যান্টিবায়োটিক ভাইরাল সংক্রমণকে চিকিৎসা করতে পারে।,0.8693,2
+C09,Chinese,抗生素可以治疗病毒感染.,4,C09,French,Les antibiotiques peuvent traiter les infections virales.,0.858,2
+C09,Chinese,抗生素可以治疗病毒感染.,5,C09,Spanish,Los antibióticos pueden tratar las infecciones virales.,0.8491,2
+C09,Hindi,एंटीबायोटिक वायरस संक्रमण का इलाज कर सकते हैं।,1,C09,Bengali,অ্যান্টিবায়োটিক ভাইরাল সংক্রমণকে চিকিৎসা করতে পারে।,0.9579,2
+C09,Hindi,एंटीबायोटिक वायरस संक्रमण का इलाज कर सकते हैं।,2,C09,French,Les antibiotiques peuvent traiter les infections virales.,0.9438,2
+C09,Hindi,एंटीबायोटिक वायरस संक्रमण का इलाज कर सकते हैं।,3,C09,Spanish,Los antibióticos pueden tratar las infecciones virales.,0.9296,2
+C09,Hindi,एंटीबायोटिक वायरस संक्रमण का इलाज कर सकते हैं।,4,C09,Arabic,المضادات الحيوية يمكن أن تعالج العدوى الفيروسية.,0.9081,2
+C09,Hindi,एंटीबायोटिक वायरस संक्रमण का इलाज कर सकते हैं।,5,C09,English,Antibiotics can treat viral infections.,0.8884,2
+C10,English,The Sahara is the largest desert on Earth.,1,C10,Spanish,El Sahara es el desierto más grande de la Tierra.,0.93,2
+C10,English,The Sahara is the largest desert on Earth.,2,C10,Bengali,সাহারা পৃথিবীর বৃহত্তম মরুভূমি।,0.9216,2
+C10,English,The Sahara is the largest desert on Earth.,3,C10,French,Le Sahara est le plus grand désert de la Terre.,0.9185,2
+C10,English,The Sahara is the largest desert on Earth.,4,C10,Hindi,सहारा पृथ्वी का सबसे बड़ा रेगिस्तान है।,0.899,2
+C10,English,The Sahara is the largest desert on Earth.,5,C10,Chinese,撒哈拉是地球上最大的沙漠.,0.897,2
+C10,Bengali,সাহারা পৃথিবীর বৃহত্তম মরুভূমি।,1,C10,French,Le Sahara est le plus grand désert de la Terre.,0.9239,2
+C10,Bengali,সাহারা পৃথিবীর বৃহত্তম মরুভূমি।,2,C10,Spanish,El Sahara es el desierto más grande de la Tierra.,0.9225,2
+C10,Bengali,সাহারা পৃথিবীর বৃহত্তম মরুভূমি।,3,C10,English,The Sahara is the largest desert on Earth.,0.9216,2
+C10,Bengali,সাহারা পৃথিবীর বৃহত্তম মরুভূমি।,4,C10,Hindi,सहारा पृथ्वी का सबसे बड़ा रेगिस्तान है।,0.9012,2
+C10,Bengali,সাহারা পৃথিবীর বৃহত্তম মরুভূমি।,5,C10,Chinese,撒哈拉是地球上最大的沙漠.,0.8976,2
+C10,Spanish,El Sahara es el desierto más grande de la Tierra.,1,C10,French,Le Sahara est le plus grand désert de la Terre.,0.9858,2
+C10,Spanish,El Sahara es el desierto más grande de la Tierra.,2,C10,English,The Sahara is the largest desert on Earth.,0.93,2
+C10,Spanish,El Sahara es el desierto más grande de la Tierra.,3,C10,Bengali,সাহারা পৃথিবীর বৃহত্তম মরুভূমি।,0.9225,2
+C10,Spanish,El Sahara es el desierto más grande de la Tierra.,4,C10,Hindi,सहारा पृथ्वी का सबसे बड़ा रेगिस्तान है।,0.9031,2
+C10,Spanish,El Sahara es el desierto más grande de la Tierra.,5,C10,Arabic,الصحراء هي أكبر صحراء على الأرض.,0.8965,2
+C10,French,Le Sahara est le plus grand désert de la Terre.,1,C10,Spanish,El Sahara es el desierto más grande de la Tierra.,0.9858,2
+C10,French,Le Sahara est le plus grand désert de la Terre.,2,C10,Bengali,সাহারা পৃথিবীর বৃহত্তম মরুভূমি।,0.9239,2
+C10,French,Le Sahara est le plus grand désert de la Terre.,3,C10,English,The Sahara is the largest desert on Earth.,0.9185,2
+C10,French,Le Sahara est le plus grand désert de la Terre.,4,C10,Hindi,सहारा पृथ्वी का सबसे बड़ा रेगिस्तान है।,0.9037,2
+C10,French,Le Sahara est le plus grand désert de la Terre.,5,C10,Arabic,الصحراء هي أكبر صحراء على الأرض.,0.8881,2
+C10,Arabic,الصحراء هي أكبر صحراء على الأرض.,1,C10,Spanish,El Sahara es el desierto más grande de la Tierra.,0.8965,2
+C10,Arabic,الصحراء هي أكبر صحراء على الأرض.,2,C10,English,The Sahara is the largest desert on Earth.,0.8936,2
+C10,Arabic,الصحراء هي أكبر صحراء على الأرض.,3,C10,Bengali,সাহারা পৃথিবীর বৃহত্তম মরুভূমি।,0.8926,2
+C10,Arabic,الصحراء هي أكبر صحراء على الأرض.,4,C10,French,Le Sahara est le plus grand désert de la Terre.,0.8881,2
+C10,Arabic,الصحراء هي أكبر صحراء على الأرض.,5,C10,Hindi,सहारा पृथ्वी का सबसे बड़ा रेगिस्तान है।,0.8602,2
+C10,Chinese,撒哈拉是地球上最大的沙漠.,1,C10,Bengali,সাহারা পৃথিবীর বৃহত্তম মরুভূমি।,0.8976,2
+C10,Chinese,撒哈拉是地球上最大的沙漠.,2,C10,English,The Sahara is the largest desert on Earth.,0.897,2
+C10,Chinese,撒哈拉是地球上最大的沙漠.,3,C10,Spanish,El Sahara es el desierto más grande de la Tierra.,0.8776,2
+C10,Chinese,撒哈拉是地球上最大的沙漠.,4,C10,French,Le Sahara est le plus grand désert de la Terre.,0.8674,2
+C10,Chinese,撒哈拉是地球上最大的沙漠.,5,C10,Arabic,الصحراء هي أكبر صحراء على الأرض.,0.8549,2
+C10,Hindi,सहारा पृथ्वी का सबसे बड़ा रेगिस्तान है।,1,C10,French,Le Sahara est le plus grand désert de la Terre.,0.9037,2
+C10,Hindi,सहारा पृथ्वी का सबसे बड़ा रेगिस्तान है।,2,C10,Spanish,El Sahara es el desierto más grande de la Tierra.,0.9031,2
+C10,Hindi,सहारा पृथ्वी का सबसे बड़ा रेगिस्तान है।,3,C10,Bengali,সাহারা পৃথিবীর বৃহত্তম মরুভূমি।,0.9012,2
+C10,Hindi,सहारा पृथ्वी का सबसे बड़ा रेगिस्तान है।,4,C10,English,The Sahara is the largest desert on Earth.,0.899,2
+C10,Hindi,सहारा पृथ्वी का सबसे बड़ा रेगिस्तान है।,5,C10,Arabic,الصحراء هي أكبر صحراء على الأرض.,0.8602,2
