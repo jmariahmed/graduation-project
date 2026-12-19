@@ -1,0 +1,71 @@
+claim_id	language	claim
+C01	English	The Earth revolves around the Sun.
+C01	Bengali	পৃথিবী সূর্যের চারপাশে ঘুরছে।
+C01	Spanish	La Tierra gira alrededor del Sol.
+C01	French	La Terre tourne autour du Soleil.
+C01	Arabic	الأرض تدور حول الشمس
+C01	Chinese	地球围绕太阳旋转.
+C01	Hindi	पृथ्वी सूर्य के चारों ओर घूमती है।
+C02	English	Water boils at 100 degrees Celsius at sea level.
+C02	Bengali	সমুদ্রপৃষ্ঠে পানি ১০০ ডিগ্রি সেলসিয়াস গরম হয়ে যায়।
+C02	Spanish	El agua hirve a 100 grados centígrados en el nivel del mar.
+C02	French	L'eau bouille à 100 degrés Celsius au niveau de la mer.
+C02	Arabic	الماء يغلي عند 100 درجة مئوية على مستوى سطح البحر
+C02	Chinese	在海平面上,水沸在100摄氏度.
+C02	Hindi	समुद्र तल पर पानी 100 डिग्री सेल्सियस पर उबलता है।
+C03	English	The Great Wall of China is visible from the Moon.
+C03	Bengali	চাঁদ থেকে চীনের দুর্গ দৃশ্যমান।
+C03	Spanish	La Gran Muralla de China es visible desde la Luna.
+C03	French	La Grande Muraille de Chine est visible depuis la Lune.
+C03	Arabic	جدار الصين العظيم مرئي من القمر
+C03	Chinese	从月球可以看到中国大城墙.
+C03	Hindi	चीन की महान दीवार चंद्रमा से दिखाई दे रही है।
+C04	English	Humans use only 10 percent of their brains.
+C04	Bengali	মানুষ তার মস্তিষ্কের মাত্র ১০ শতাংশ ব্যবহার করে।
+C04	Spanish	Los humanos solo usan el 10 por ciento de su cerebro.
+C04	French	Les humains n'utilisent que 10% de leur cerveau.
+C04	Arabic	البشر لا يستخدمون سوى 10 في المائة من أدمغتنا
+C04	Chinese	人类只使用10%的大脑.
+C04	Hindi	मनुष्य अपने मस्तिष्क का केवल 10 प्रतिशत ही उपयोग करते हैं।
+C05	English	Lightning never strikes the same place twice.
+C05	Bengali	বজ্রপাত কখনো একই জায়গায় দুবার আঘাত করে না।
+C05	Spanish	El rayo nunca golpea el mismo lugar dos veces.
+C05	French	La foudre ne frappe jamais deux fois le même endroit.
+C05	Arabic	الرعد لا يضرب نفس المكان مرتين
+C05	Chinese	闪电从来没有两次撞击同一地点.
+C05	Hindi	बिजली कभी भी एक ही स्थान पर दो बार नहीं आती है।
+C06	English	Bats are blind.
+C06	Bengali	ব্যাটস অন্ধ।
+C06	Spanish	Los murciélagos son ciegos.
+C06	French	Les chauves-souris sont aveugles.
+C06	Arabic	الخفافيش عمياء
+C06	Chinese	蝙蝠是盲人.
+C06	Hindi	चमगादड़ अंधे हैं।
+C07	English	Gold is heavier than silver.
+C07	Bengali	সোনা রূপা থেকে ভারী।
+C07	Spanish	El oro es más pesado que la plata.
+C07	French	L'or est plus lourd que l'argent.
+C07	Arabic	الذهب ثقيل من الفضة
+C07	Chinese	金比银更重.
+C07	Hindi	सोने चांदी से भारी है।
+C08	English	The seasons are caused by Earth's distance from the Sun.
+C08	Bengali	পৃথিবীর সূর্য থেকে দূরত্বের কারণে ঋতুগুলো উৎপন্ন হয়।
+C08	Spanish	Las estaciones son causadas por la distancia de la Tierra al Sol.
+C08	French	Les saisons sont causées par la distance de la Terre du Soleil.
+C08	Arabic	المواسم تسبب بعيد الأرض عن الشمس
+C08	Chinese	季节是由于地球与太阳的距离造成的.
+C08	Hindi	मौसम पृथ्वी के सूर्य से दूरी के कारण होते हैं।
+C09	English	Antibiotics can treat viral infections.
+C09	Bengali	অ্যান্টিবায়োটিক ভাইরাল সংক্রমণকে চিকিৎসা করতে পারে।
+C09	Spanish	Los antibióticos pueden tratar las infecciones virales.
+C09	French	Les antibiotiques peuvent traiter les infections virales.
+C09	Arabic	المضادات الحيوية يمكن أن تعالج العدوى الفيروسية.
+C09	Chinese	抗生素可以治疗病毒感染.
+C09	Hindi	एंटीबायोटिक वायरस संक्रमण का इलाज कर सकते हैं।
+C10	English	The Sahara is the largest desert on Earth.
+C10	Bengali	সাহারা পৃথিবীর বৃহত্তম মরুভূমি।
+C10	Spanish	El Sahara es el desierto más grande de la Tierra.
+C10	French	Le Sahara est le plus grand désert de la Terre.
+C10	Arabic	الصحراء هي أكبر صحراء على الأرض.
+C10	Chinese	撒哈拉是地球上最大的沙漠.
+C10	Hindi	सहारा पृथ्वी का सबसे बड़ा रेगिस्तान है।
