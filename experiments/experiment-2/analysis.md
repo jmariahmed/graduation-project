@@ -7,6 +7,11 @@
 **Evaluation conditions:** Claim-only and claim-with-evidence  
 **Execution environment:** Google Colab, CPU runtime
 
+## Notebook and Dataset
+
+- **Google Colab notebook:** https://colab.research.google.com/drive/1vm8BBMgwW_sv-48NBNOj9MOwu3xPe7CC?usp=sharing
+- **GitHub notebook:**
+
 ## 1. Introduction
 
 This experiment investigated whether providing a language model with supporting evidence improves its ability to assess the accuracy of online claims.
