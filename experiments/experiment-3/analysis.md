@@ -1,5 +1,18 @@
 # Experiment 3: Manual Relevance Evaluation of Multilingual Claim Retrieval
 
+**Experiment:** Manual Relevance Evaluation of Multilingual Claim Retrieval  
+**Model:** LaBSE (Language-agnostic BERT Sentence Embedding)  
+**Dataset:** 10 underlying claims across 7 languages (70 claim-language entries)  
+**Evaluation queries:** 70  
+**Retrieved results:** Top-5 per query (350 query-result pairs)  
+**Evaluation metrics:** Precision@5 and Mean Reciprocal Rank (MRR)  
+**Relevance scoring:** 0 = Irrelevant, 1 = Partially relevant, 2 = Highly relevant  
+- **Google Colab notebook:** https://colab.research.google.com/drive/1PC5lqq3dKwmxYUtqky_udq_n-kcCYKaM?usp=sharing)
+- **GitHub notebook:** [INSERT YOUR EXPERIMENT 3 GITHUB LINK]
+- **Scored dataset:** [experiment3_manual_relevance_scored.csv](experiment3_manual_relevance_scored.csv)
+
+---
+
 ## 1. Introduction
 
 Experiment 3 evaluated the retrieval performance of ClaimTrail’s multilingual claim-history system. The experiment investigated whether LaBSE (Language-agnostic BERT Sentence Embedding) could retrieve semantically equivalent versions of claims across different languages.
