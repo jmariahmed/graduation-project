@@ -8,7 +8,7 @@
 **Evaluation metrics:** Precision@5 and Mean Reciprocal Rank (MRR)  
 **Relevance scoring:** 0 = Irrelevant, 1 = Partially relevant, 2 = Highly relevant  
 - **Google Colab notebook:** https://colab.research.google.com/drive/1PC5lqq3dKwmxYUtqky_udq_n-kcCYKaM?usp=sharing)
-- **GitHub notebook:** [INSERT YOUR EXPERIMENT 3 GITHUB LINK]
+- **GitHub notebook:** https://github.com/jmariahmed/graduation-project/blob/52262e355b1b0394a78f1030d535bb14a58576c8/experiments/experiment-3/Experiment_3_Retrieval_Relevance.ipynb
 - **Scored dataset:** [experiment3_manual_relevance_scored.csv](experiment3_manual_relevance_scored.csv)
 
 ---
