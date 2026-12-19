@@ -8,7 +8,7 @@
 
 ## Notebook and Dataset
 
-- **Google Colab notebook:** [Insert your Colab notebook link here]
+- **Google Colab notebook:** https://colab.research.google.com/drive/1mjDQMIcNjgdfq7y5zAOwW31ZIT3cpWl_?usp=sharing
 - **GitHub notebook:** [Insert the link to the `.ipynb` file here]
 - **Dataset:** `multilingual_dataset.csv`
 
